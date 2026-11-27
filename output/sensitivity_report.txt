@@ -1,0 +1,16 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+Student: Pedral
+Student ID: TUPM-26-1860
+Random Seed: 261860
+Verification Value: 138
+Selected Features: Feature_079,Feature_123,Feature_150,Feature_172,Feature_406
+Bootstrap Repetitions: 200
+Largest Change in Mean Difference: 0.004337
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Interpretation Notes:
+- Available-case analysis excludes missing entries per feature and group.
+- Full-dataset median imputation shifts group means when missingness differs across outcomes.
+- Stratified bootstrap 95% confidence intervals quantify resampling variability.
